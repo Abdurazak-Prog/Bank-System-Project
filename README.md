@@ -41,7 +41,7 @@ A console-based banking application developed using C++. The system allows users
 ## 🚀 How to Run
 
 1. Clone this repository:
-   ```
+   ```bash
 https://github.com/Abdurazak-Prog/Bank-System-Project.git   ```
 2. Open the `.sln` file using Microsoft Visual Studio.
 3. Build the solution.
